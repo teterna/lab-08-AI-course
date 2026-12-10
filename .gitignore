@@ -7,3 +7,6 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# checkpoints written by the program
+*.ckpt.json
